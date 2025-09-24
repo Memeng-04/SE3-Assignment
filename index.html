@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Fitness Coach</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI Fitness Assistant</h1>
+
+    <form id="fitnessForm">
+      <label>Height (cm): <input type="number" name="height" required></label>
+      <label>Weight (kg): <input type="number" name="weight" required></label>
+      <label>Fitness Level:
+        <select name="fitnessLevel" required>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+        </select>
+      </label>
+      <label>Goal:
+        <select name="goal" required>
+          <option>Lose weight</option>
+          <option>Gain muscle</option>
+          <option>Maintain</option>
+        </select>
+      </label>
+      <label>Workouts per week: <input type="number" name="frequency" min="0" max="7" required></label>
+      <button type="submit">Get My Plan</button>
+    </form>
+
+    <div id="output">
+      <h2>Your Personalized Plan</h2>
+      <pre id="result"></pre>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
